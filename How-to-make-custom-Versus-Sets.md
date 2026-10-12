@@ -5,43 +5,72 @@ In it you can modify everything about the set. Usually that is done by referring
 
 Let's go through each of the variables we can set:
 
-- myDescriptor: Here you can enter a name of a PresetDescriptor Object. 
+**myDescriptor**
+-------
+Here you can enter a name of a PresetDescriptor Object. 
 This can control stuff like the name, info card and these comparison arrows.
 
 You can make a new PresetDescriptor Object in moria/game system data/juice/ui/descriptors/pvppresetsdescriptors.juice
 Such an Object contains
+
 "myName" which controls the name as you guessed. You can refer to a uid from the menu.locpack files (at moria/localization/packages) and make a new entry there, with whatever you want the name to be in all the languages (make sure that entry has a unique uid, that is shared across the languages).
+
 "myInfoCardLayout" refers to the layout of the infocard. You can just leave it at the default one, but if you want you can also refer to a new entry in and make it in moria/game system data/juice/ui/descriptors/infocard/infocardtemplates.juice.
+
 "myInfoCardSlotComparison" refers to the comparison arrows. You can make a new entry in moria/game system data/juice/ui/descriptors/pvppresetsslotcomparison.juice
 
-- myFighterSetup: Here you can refer the base stats of the fighter.
 
-"myRank" controls HP. 
+**myFighterSetup**
+
+Here you can refer the base stats of the fighter.
+
+- "myRank"
+
+Controls HP. 
+
 Specifically it refers to the Ranks List Object. Refer to it with "RankX", where X is the X-1st element in the List (0 is first element)
 You can make a new entry in moria\game system data\juice\fighter\params\pvp_ranksparameters_... with a RanksParameters Object. 
 Make sure to also List it in the named position inside the List Object.
 
-"myMoveAbility" controls everything movement related. 
+
+- "myMoveAbility"
+
+Controls everything movement related. 
+
 Specifically it refers to the ListMoveAbilitiesSettings List Object. Refer to it with "CoreX", where X is the X-1st element in the List (0 is first element)
 You can make a new entry in moria\game system data\juice\movesettings\pvp_moveabilities_... with a MoveAbilitiesSettings Object.
 Make sure to also List it in the named position inside the List Object.
 I will go into more detail about MoveAbilitiesSettings in a bit.
 
-"my[...]Available" is a boolean, that can control whether or not the set has a Primary/Secondary Weapon/Technique.
 
-"my[Primary/Secondary]WeaponId" controls which primary/secondary the set has. 
+- "my[...]Available"
+
+Is a boolean, that can control whether or not the set has a Primary/Secondary Weapon/Technique.
+
+
+- "my[Primary/Secondary]WeaponId"
+
+Controls which primary/secondary the set has. 
+
 Specifically it refers to the ListWeaponSettings List Object. Refer to it with "WeaponX", where X is the X-1st element in the List (0 is first element)
 You can make a new entry in moria\assets\weaponsettings\pvp_dm_... with a WeaponSettings Object.
 I will go into more detail about WeaponSettings in a bit.
 
 
-- mySkillTreeSetup: Here you can control the Skills.
+**mySkillTreeSetup**
+-------
+Here you can control the Skills.
 
-"mySkillBonusID" refers to a Skill from "moria/game system data/juice/skilltree/pvp_skilltree_...", that is Listed inside the "SkillTree" List Object
+- "mySkillBonusID" 
+
+Refers to a Skill from "moria/game system data/juice/skilltree/pvp_skilltree_...", that is Listed inside the "SkillTree" List Object
 You can either refer to an existing one or make a new one, by creating a new Skill Object in the skilltree file Object and mention it in the "Skill Tree Object"
 
-"mySkillLevel" determines the level of that Skill.
-The pvp skilltree files set the variable "myUseCumulativeSkillBonus" to false. That means a higher skill level does not inherit the properties of lower level. Instead it only has the propreties of the current level (e.g. level 1 dash damage is 10, level 2 is 20. Then level 2 is 20 dash damage instead of 30.) I suggest we keep it at false, to not mess up all the other Skills. for the normal sets.
+- "mySkillLevel" 
+
+Determines the level of that Skill.
+The pvp skilltree files set the variable "myUseCumulativeSkillBonus" to false. That means a higher skill level does not inherit the properties of lower level. Instead it only has the propreties of the current level (e.g. level 1 dash damage is 10, level 2 is 20. Then level 2 is 20 dash damage instead of 30.) 
+I suggest we keep it at false, to not mess up all the other Skills for the normal sets.
 
 You can make a new Skill Level inside the Skill Object. You do so by adding a new "Step" object inside the List Object "mySteps". "mySkillLevel" X is the X-1st element in the List.
 Inside the Step Object you can make the Skill do whatever you want.
