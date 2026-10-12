@@ -40,7 +40,8 @@ Controls everything movement related.
 Specifically it refers to the ListMoveAbilitiesSettings List Object. Refer to it with "CoreX", where X is the X-1st element in the List (0 is first element)
 You can make a new entry in moria\game system data\juice\movesettings\pvp_moveabilities_... with a MoveAbilitiesSettings Object.
 Make sure to also List it in the named position inside the List Object.
-I will go into more detail about MoveAbilitiesSettings in a bit.
+
+For more detail about MoveAbilitiesSettings see [How to make custom Movesets](https://github.com/gggga00/Mario-Rabbids-Community-Versus-Sets/wiki/How-to-make-custom-Movesets)
 
 
 - "my[...]Available"
@@ -54,7 +55,8 @@ Controls which primary/secondary the set has.
 
 Specifically it refers to the ListWeaponSettings List Object. Refer to it with "WeaponX", where X is the X-1st element in the List (0 is first element)
 You can make a new entry in moria\assets\weaponsettings\pvp_dm_... with a WeaponSettings Object.
-I will go into more detail about WeaponSettings in a bit.
+
+For more details about WeaponSettings see [How to make custom Weapons](https://github.com/gggga00/Mario-Rabbids-Community-Versus-Sets/wiki/How-to-make-custom-Weapons)
 
 
 **mySkillTreeSetup**
