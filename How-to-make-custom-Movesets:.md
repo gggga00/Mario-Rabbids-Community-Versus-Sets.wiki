@@ -2,6 +2,8 @@
 I suggest that to keep things organized for each new custom set we make a new myMoveAbilitiesParameters Object. So let's cover some of the stats in myMoveAbilitiesParameters.
 
 I think most of these stats are fairly self explanatory, so I'll just list all the things you can set:
+
+
 "myAom"
 
 "myAomChase"
