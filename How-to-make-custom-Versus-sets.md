@@ -21,7 +21,7 @@ Such an Object contains
 
 
 **myFighterSetup**
-
+--------
 Here you can refer the base stats of the fighter.
 
 - "myRank"
