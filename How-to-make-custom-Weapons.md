@@ -251,8 +251,7 @@ myArchetypeToCheck
 "myWeaponCategory"
 -------
 The category of the weapon. 
-Do not change this to a category the character doesn't usually have, as that can prevent the animation from playing out properly. 
-You can still change every other aspect of the weapon to match a different category though.
+If you change this category make sure to also change the model to one of a fitting weapon type, otherwise the animation may not play out properly. 
 
 Here are all of the existing categories: 
 
