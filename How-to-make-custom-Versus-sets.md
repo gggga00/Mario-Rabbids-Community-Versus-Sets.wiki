@@ -1,6 +1,16 @@
 To add a new set make a new FighterPreset Object in moria/game system data/juice/pvp/fighterpresets.juice. This is fundamentaly what a versus set is.
 
-In it you can modify everything about the set. Usually that is done by referring to other files though and I recommend you do so as well, so we can keep everything nice and organized. This is espacially important when the amount of sets we add grows large.
+To make sure the game recognizes your new set as unique, adjust the uid to be a unique number.
+To ensure that this stays the case as the amount of sets grows I decided on a scheme that you should adhere to when entering the uid:
+
+It is as follow: D7AA725759D62DFA000000000X00000Y
+
+Where 'X' is the number of the character and
+'Y' is the number of the set of that character, both as integers instead of hex.
+
+For a current list of all sets see [List of all included Versus Sets](https://github.com/gggga00/Mario-Rabbids-Community-Versus-Sets/wiki/List-of-all-Versus-sets-included)
+
+In the FighterPreset Object you can modify everything about the set. Usually that is done by referring to other files though and I recommend you do so as well, so we can keep everything nice and organized. This is espacially important when the amount of sets we add grows large.
 
 
 Let's go through each of the variables we can set:
