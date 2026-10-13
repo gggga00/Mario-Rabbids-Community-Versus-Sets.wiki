@@ -25,6 +25,15 @@ Such an Object contains
 
 "myName" which controls the name as you guessed. You can refer to a uid from the menu.locpack files (at moria/localization/packages) and make a new entry there, with whatever you want the name to be in all the languages (make sure that entry has a unique uid, that is shared across the languages).
 
+Once again to ensure uniqueness with scaling you should follow a set scheme:
+
+It is as follow: D7AA725759E8BCDD000000000X00000Y
+
+Where 'X' is the number of the character and
+'Y' is the number of the set of that character, both as integers instead of hex.
+
+
+
 "myInfoCardLayout" refers to the layout of the infocard. You can just leave it at the default one, but if you want you can also refer to a new entry in and make it in moria/game system data/juice/ui/descriptors/infocard/infocardtemplates.juice.
 
 "myInfoCardSlotComparison" refers to the comparison arrows. You can make a new entry in moria/game system data/juice/ui/descriptors/pvppresetsslotcomparison.juice
