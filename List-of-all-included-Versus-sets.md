@@ -6,7 +6,6 @@ Mario
 4. All-Purpose Balanced
 5. Quick Draw Balanced
 6. Big Stomp Balanced
-7. Tech Demo (by gggga)
 
 
 Rabbid Peach
@@ -40,6 +39,7 @@ Luigi
 4. All-Purpose Balanced
 5. Inky Balanced
 6. Multi Draw Balanced
+7. Tech Demo (by gggga)
 
 
 Rabbid Mario
