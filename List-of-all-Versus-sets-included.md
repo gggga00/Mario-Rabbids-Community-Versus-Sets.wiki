@@ -3,6 +3,9 @@ Mario
 1. All-Purpose
 2. Quick Draw
 3. Big Stomp
+4. All-Purpose Balanced
+5. Quick Draw Balanced
+6. Big Stomp Balanced
 
 
 Rabbid Peach
@@ -10,14 +13,22 @@ Rabbid Peach
 1. All-Purpose
 2. Healer
 3. Smacker
+4. All-Purpose Balanced
+5. Healer Balanced
+6. Smacker Balanced
+7. Smacker 1.0AS
 
 
 Rabbid Luigi
 ------
-1. All-Purpose
-2. Vampiric
-3. Debilitator
-4. Invader (by Switch)
+1. All-Purpose*
+2. Vampiric*
+3. Debilitator*
+4. All-Purpose Balanced
+5. Vampiric Balanced
+6. Debilitator Balanced
+7. Vampiric 1.0AS
+8. Invader (by Switch)
 
 
 Luigi
@@ -25,6 +36,9 @@ Luigi
 1. All-Purpose
 2. Inky
 3. Multi Draw
+4. All-Purpose Balanced
+5. Inky Balanced
+6. Multi Draw Balanced
 
 
 Rabbid Mario
@@ -32,6 +46,9 @@ Rabbid Mario
 1. All-Purpose
 2. Explosive
 3. Medusa
+4. All-Purpose Balanced
+5. Explosive Balanced
+6. Medusa Balanced
 
 
 Peach
@@ -39,17 +56,28 @@ Peach
 1. All-Purpose
 2. Protector
 3. Icy
-
+4. All-Purpose Balanced
+5. Protector Balanced
+6. Icy Balanced
+7. Protector 1.0AS
 
 Rabbid Yoshi
 ------
 1. All-Purpose
 2. Big Dash
 3. Scary
-
+4. All-Purpose Balanced
+5. Big Dash Balanced
+6. Scary Balanced
+7. Big Dash 1.0AS
+8. Scary 1.0AS
 
 Yoshi
 ------
 1. All-Purpose
 2. Quake N' Shake
 3. Happy Fortune
+4. All-Purpose Balanced
+5. Quake N' Shake Balanced
+6. Happy Fortune Balanced
+
