@@ -41,7 +41,7 @@ Specifically it refers to the ListMoveAbilitiesSettings List Object. Refer to it
 You can make a new entry in moria\game system data\juice\movesettings\pvp_moveabilities_... with a MoveAbilitiesSettings Object.
 Make sure to also List it in the named position inside the List Object.
 
-For more detail about MoveAbilitiesSettings see [How to make custom Movesets](https://github.com/gggga00/Mario-Rabbids-Community-Versus-Sets/wiki/How-to-make-custom-Movesets)
+For more detail about MoveAbilitiesSettings see [How to make custom Movement Sets](https://github.com/gggga00/Mario-Rabbids-Community-Versus-Sets/wiki/How-to-make-custom-Movesets)
 
 
 - "my[...]Available"
