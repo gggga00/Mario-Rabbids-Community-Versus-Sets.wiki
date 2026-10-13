@@ -51,6 +51,9 @@ Specifically it refers to the Ranks List Object. Refer to it with "RankX", where
 You can make a new entry in moria\game system data\juice\fighter\params\pvp_ranksparameters_... with a RanksParameters Object. 
 Make sure to also List it in the named position inside the List Object.
 
+The Value for "myRank" is an enum, so if the X exceeds the elements listed in the enum declaration at moria\game system data\fruit\fighter\fighter_enums.fruit under "EnumSetupRank", it won't work. 
+So make sure that the Rank you want use is listed and if not add it to fighter_enums.fruit.
+
 
 - "myMoveAbility"
 
@@ -61,6 +64,9 @@ You can make a new entry in moria\game system data\juice\movesettings\pvp_moveab
 Make sure to also List it in the named position inside the List Object.
 
 For more detail about MoveAbilitiesSettings see [How to make custom Movement Sets](https://github.com/gggga00/Mario-Rabbids-Community-Versus-Sets/wiki/How-to-make-custom-Movement-Sets)
+
+The Value for "myMoveAbility" is an enum, so if the X exceeds the elements listed in the enum declaration at moria\game system data\fruit\fighter\fighter_enums.fruit under "EnumSetupMove", it won't work. 
+So make sure that the Core you want use is listed and if not add it to fighter_enums.fruit.
 
 
 - "my[...]Available"
