@@ -311,7 +311,7 @@ mySpeedCurve
 myMissedMaxDistance
 
 
-Here are more attributes it gets depending on what "myWeaponCategory is set to"
+Here are more attributes it gets depending on what "myWeaponCategory" is set to
 
 - Shotgun:
 
