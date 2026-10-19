@@ -29,7 +29,7 @@ Rabbid Luigi
 6. Debilitator Balanced
 7. Vampiric 1.0AS
 8. Invader (by Switch)
-
+9. Brawler (by Gibus)
 
 Luigi
 ------
@@ -61,6 +61,7 @@ Peach
 5. Protector Balanced
 6. Icy Balanced
 7. Protector 1.0AS
+8. Fly Swatter (by Gibus)
 
 Rabbid Yoshi
 ------
@@ -72,6 +73,7 @@ Rabbid Yoshi
 6. Scary Balanced
 7. Big Dash 1.0AS
 8. Scary 1.0AS
+9. Nanomachines, Son! (by Gibus)
 
 Yoshi
 ------
