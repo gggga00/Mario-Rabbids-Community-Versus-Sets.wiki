@@ -252,6 +252,7 @@ myArchetypeToCheck
 -------
 The category of the weapon. 
 If you change this category make sure to also change the model to one of a fitting weapon type, otherwise the animation may not play out properly. 
+If you also want to use the respective AttackParameters and/or BulletParameters make sure to add them as includes at the top of the file.
 
 Here are all of the existing categories: 
 
