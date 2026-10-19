@@ -8,6 +8,8 @@ It is as follow: D7AA725759D62DFA000000000X00000Y
 Where 'X' is the number of the character and
 'Y' is the number of the set of that character, both as integers instead of hex.
 
+To then also make the set available for versus you will have to add it in the FighterPresetsList of that specific character, which is located in the GameMode_Deathmatch Object at the end of the fighterpresets.juice file.
+
 For a current list of all sets see [List of all included Versus Sets](https://github.com/gggga00/Mario-Rabbids-Community-Versus-Sets/wiki/List-of-all-Versus-sets-included)
 
 In the FighterPreset Object you can modify everything about the set. Usually that is done by referring to other files though and I recommend you do so as well, so we can keep everything nice and organized. This is espacially important when the amount of sets we add grows large.
