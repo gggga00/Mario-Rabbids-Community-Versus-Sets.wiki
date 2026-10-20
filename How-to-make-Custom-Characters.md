@@ -1,4 +1,4 @@
-Note: Do not submit any custom characters yet. We first want to decided on a clean, scaleable process to do so.
+Note: Do not submit any custom characters yet. We first want to decided on a clean, scaleable process to do so for this mod.
 
 
 A character at its core is a FighterSettings Object. These are usually declared in the .mfightersettings files (moria\assets\fightersettings\pvp_dm_...)
