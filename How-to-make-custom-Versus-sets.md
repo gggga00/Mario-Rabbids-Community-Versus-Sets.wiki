@@ -49,7 +49,7 @@ Here you can refer the base stats of the fighter.
 
 Controls HP. 
 
-Specifically it refers to the Ranks List Object. Refer to it with "RankX", where X is the X-1st element in the List (0 is first element)
+Specifically it refers to the Ranks List Object. Refer to it with "RankX", where X is the X-1st element in the List (0 is the first element)
 You can make a new entry in moria\game system data\juice\fighter\params\pvp_ranksparameters_... with a RanksParameters Object. 
 Make sure to also List it in the named position inside the List Object.
 
@@ -61,7 +61,7 @@ So make sure that the Rank you want use is listed and if not add it to fighter_e
 
 Controls everything movement related. 
 
-Specifically it refers to the ListMoveAbilitiesSettings List Object. Refer to it with "CoreX", where X is the X-1st element in the List (0 is first element)
+Specifically it refers to the ListMoveAbilitiesSettings List Object. Refer to it with "CoreX", where X is the Xth element in the List (1 is the first element)
 You can make a new entry in moria\game system data\juice\movesettings\pvp_moveabilities_... with a MoveAbilitiesSettings Object.
 Make sure to also List it in the named position inside the List Object.
 
