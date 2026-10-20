@@ -80,7 +80,7 @@ Is a boolean, that can control whether or not the set has a Primary/Secondary We
 
 Controls which primary/secondary the set has. 
 
-Specifically it refers to the ListWeaponSettings List Object. Refer to it with "WeaponX", where X is the X-1st element in the List (0 is first element)
+Specifically it refers to the ListWeaponSettings List Object. Refer to it with "WeaponX", where X is the Xth element in the List (1 is the first element)
 You can make a new entry in moria\assets\weaponsettings\pvp_dm_... with a WeaponSettings Object.
 
 For more details about WeaponSettings see [How to make custom Weapons](https://github.com/gggga00/Mario-Rabbids-Community-Versus-Sets/wiki/How-to-make-custom-Weapons)
