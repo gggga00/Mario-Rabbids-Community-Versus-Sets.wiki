@@ -25,7 +25,7 @@ This can control stuff like the name, info card and these comparison arrows.
 You can make a new PresetDescriptor Object in moria/game system data/juice/ui/descriptors/pvppresetsdescriptors.juice
 Such an Object contains
 
-"myName" which controls the name as you guessed. You can refer to a uid from the menu.locpack files (at moria/localization/packages) and make a new entry there, with whatever you want the name to be in all the languages (make sure that entry has a unique uid, that is shared across the languages and that it only uses available characters/symbols).
+"myName" which controls the name as you guessed. You can refer to a uid from the menu.locpack files (at moria/localization/packages) and make a new entry there, with whatever you want the name to be in all the languages (make sure that entry has a unique uid, that is shared across the languages). If you want to use certain characters, e.g. commas, put the name inside the menu.locpack file in quotation marks.
 
 Once again to ensure uniqueness with scaling you should follow a set scheme:
 
