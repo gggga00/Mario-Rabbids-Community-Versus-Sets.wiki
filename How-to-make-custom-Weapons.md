@@ -27,69 +27,73 @@ Various weapon stats.
 
 Here are all the built in ones:
 
-myDamageBase
+myDamageBase: Base damage
 
-myDamageMin
+myDamageMin: myDamageBase + myDamageMin is the lower bounde of the damage range
 
-myDamageMax
+myDamageMax: myDamageBase + myDamageMax is the upper bound of the damage range
 
-myCoverDamage
+myCoverDamage: Cover Damage 
 
-myShapeRadius
+myHitChance: Chance not to crit
 
-myShapeAngle
+mySuperChance: Chance to crit
 
-myShapeOffset
+mySuperDamageMod: (myDamageBase + myDamageMax) * (1 + mySuperDamageMod) is the crit damage 
 
-myConeHasCapsule
+myTargetingRangeMin: Minimum targeting range
 
-myConeHasInnerCapsule
+myTargetingRangeMax: Maximum targeting range
 
-myDamageOcclusion
+myTargetingHeightMax: Maximum targeting height 
 
-myListIgnorePositionings
+myReactTargetingHeightMax: Maximum targeting height for reaction shots
 
-myHitChance
+myCooldown: Usage cooldown of the weapon
 
-mySuperChance
+myProjectiles_Number: Amount of projectiles per shot. Just visual
 
-mySuperDamageMod
+myNoCoverDamage: If TRUE attack doesn't damage cover
 
-myTargetingRangeMin
+myNoFriendlyFire: If TRUE attack doesn't damage teammates
 
-myTargetingRangeMax
+myNoSelfDamage: If TRUE attack doesn't damage self
 
-myTargetingHeightMax
+myVampireAttackGain: Vampire gain curve
 
-myReactTargetingHeightMax
+myListIgnorePositionings: List of PositionCondition Objects. The attacke will ignore the present positioning conditions on the target
 
-myCooldown
+myShapeRadius: Radius of the cone
 
-myProjectiles_Number
+myShapeAngle: Angle of the cone
 
-myNoCoverDamage
+myShapeOffset: Offset for the cone along the aim axis
 
-myNoFriendlyFire
+myConeHasCapsule: 
 
-myNoSelfDamage
+myConeHasInnerCapsule: 
 
-myShapeDamageCurve
+myDamageOcclusion: DamageOcclusion Object, which itself can determine
+- myIgnoreFighterOcclusion: If TRUE, ignores occlusion created by a character
+- myOcclusionLevel: If TRUE, occlude cells on different height alltogether
+- myOcclusionInLevel: Occlude cells depending on y offset
+- myOcclusionLoF: Occlude using 3d line of fire starting from the given y offset
 
-myVampireAttackGain
+myShapeDamageCurve: Damage drop off curve
 
-myChanceModCurve
+myChanceModCurve: Chance modifier curve based on outcomes of all Targets inside the cone
 
-myTargetsNumber
+myTargetsNumber: 
 
-myTargetsNumberInReact
+myTargetsNumberInReact: 
 
-myMaxDistanceBetweenTargets
+myMaxDistanceBetweenTargets: 
 
-myAttackerMaxDistance
+myAttackerMaxDistance: 
 
-myShouldConsiderAttackerRange
+myShouldConsiderAttackerRange: 
 
-myShouldConeAoeExcludeAttackerCover
+myShouldConeAoeExcludeAttackerCover: If TRUE the cone AOE will exclude your own cover
 
 
 
