@@ -23,9 +23,7 @@ Unlock description. Refers to an Object in "moria/game system data/juice/ui/desc
 
 "myAttackParameters"
 -----
-Various weapon stats.
-
-Here are all the built in ones:
+Various weapon stats. Here are all the built in ones:
 
 myDamageBase: Base damage
 
