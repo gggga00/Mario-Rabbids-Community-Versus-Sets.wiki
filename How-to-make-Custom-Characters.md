@@ -1,3 +1,6 @@
+Note: Do not submit any custom characters yet. We first want to decided on a clean, scaleable process to do so.
+
+
 A character at its core is a FighterSettings Object. These are usually declared in the .mfightersettings files (moria\assets\fightersettings\pvp_dm_...)
 
 Since we currently can't add entirely new files you either have to make use of existing FighterSettings Objects or add new ones inside existing files. Note here, that it has to be the first FighterSettings Object inside that file or else it will not be considered by the game. 
