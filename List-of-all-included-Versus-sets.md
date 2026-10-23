@@ -83,4 +83,4 @@ Yoshi
 4. All-Purpose Balanced
 5. Quake N' Shake Balanced
 6. Happy Fortune Balanced
-
+7. Apocalyptic (by PhoenixCage)
