@@ -6,6 +6,7 @@ Mario
 4. All-Purpose Balanced
 5. Quick Draw Balanced
 6. Big Stomp Balanced
+7. Sticky (by natnew)
 
 
 Rabbid Peach
@@ -50,6 +51,7 @@ Rabbid Mario
 4. All-Purpose Balanced
 5. Explosive Balanced
 6. Medusa Balanced
+7. Counter Blower (by Tipchunky)
 
 
 Peach
