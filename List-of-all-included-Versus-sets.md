@@ -85,3 +85,7 @@ Yoshi
 5. Quake N' Shake Balanced
 6. Happy Fortune Balanced
 7. Apocalyptic (by PhoenixCage)
+
+
+------
+You can find more detailed descriptions of each set here: [Community-made Versus Sets](https://docs.google.com/document/d/1bF_FwoesLade4LztuMCDfPS6zpeBIai24m1qodl1tW8)
