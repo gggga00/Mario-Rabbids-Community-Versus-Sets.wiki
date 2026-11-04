@@ -88,4 +88,4 @@ Yoshi
 
 
 ------
-You can find more detailed descriptions of each set here: [Community-made Versus Sets](https://docs.google.com/document/d/1bF_FwoesLade4LztuMCDfPS6zpeBIai24m1qodl1tW8)
+You can find more descriptions of each set here: [Community-made Versus Sets](https://docs.google.com/document/d/1bF_FwoesLade4LztuMCDfPS6zpeBIai24m1qodl1tW8)
