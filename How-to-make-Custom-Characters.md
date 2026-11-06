@@ -3,7 +3,7 @@ Note: Do not submit any custom characters yet. We first want to decided on a cle
 
 A character at its core is a FighterSettings Object. These are usually declared in the .mfightersettings files (moria\assets\fightersettings\pvp_dm_...)
 
-Since we currently can't add entirely new files you either have to make use of existing FighterSettings Objects or add new ones inside existing files. Note here, that it has to be the first FighterSettings Object inside that file or else it will not be considered by the game. 
+You can either make an entirely new file for the FighterSettingsObject or add it to an existing file. Note here, that it has to be the first FighterSettings Object inside that file or else it will not be considered by the game. 
 
 To add it to versus:
 Inside moria\game system data\juice\pvp\fighterpresets.juice is a GameModeFighterPresets Object, containing "myPresetsGroup". 
