@@ -1,3 +1,7 @@
+You can find detailed descriptions of each set here: [Community-made Versus Sets](https://docs.google.com/document/d/1bF_FwoesLade4LztuMCDfPS6zpeBIai24m1qodl1tW8)
+
+------
+
 Mario
 ------
 1. All-Purpose
@@ -86,6 +90,3 @@ Yoshi
 6. Happy Fortune Balanced
 7. Apocalyptic (by PhoenixCage)
 
-
-------
-You can find more descriptions of each set here: [Community-made Versus Sets](https://docs.google.com/document/d/1bF_FwoesLade4LztuMCDfPS6zpeBIai24m1qodl1tW8)
