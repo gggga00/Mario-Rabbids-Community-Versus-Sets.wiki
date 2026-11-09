@@ -22,6 +22,7 @@ Rabbid Peach
 5. Healer Balanced
 6. Smacker Balanced
 7. Smacker 1.0AS
+8. Necromancer (by Tipchunky)
 
 
 Rabbid Luigi
